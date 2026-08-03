@@ -185,5 +185,5 @@ For every record in every report:
 
 ## Author
 
-**Ravikant Bedi** — SCL Internship Project  
+**Ravikant Bedi**  
 GitHub: [https://github.com/RavikantBedi/SCL_v26_2](https://github.com/RavikantBedi/SCL_v26_2)
