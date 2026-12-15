@@ -1,11 +1,5 @@
 # SCL Automation – Network Asset Reconciliation System
 
-## Live demo
-
-[Try the sample-data walkthrough](https://ravikant-bedi-engineering.tesla-7125.chatgpt.site/demo/)
-
-This is a simplified browser-based demonstration with fictional records, not the original internship deployment.
-
 **An automated web application for reconciling network assets by comparing TXT source binding files against Excel inventory records — with categorized unmatched reports, user name enrichment, date-based filtering, and automated IP/MAC exclusions.**
 
 Developed as part of internship work at SCL to automate asset verification, reduce manual reconciliation efforts, and deliver professional, downloadable Excel reports through a modern dark-themed web UI.
